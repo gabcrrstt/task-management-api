@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Projeto%20pessoal-2e8b57?style=flat-square" alt="Projeto pessoal"/>
+  <img src="https://img.shields.io/badge/Estudo%20·%20curso%20de%20NestJS-2e8b57?style=flat-square" alt="Estudo · curso de NestJS"/>
 </p>
 
 <details>
